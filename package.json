@@ -3,12 +3,22 @@
 	"scripts": {
 		"postinstall": "cp -nv .env.template .env || true",
 		"dev": "tsx --env-file=.env src/index.ts",
-		"build": "tsc",
-		"start": "node --env-file .env ./dist/index.js"
+		"build": "tsc -p tsconfig.build.json",
+		"start": "node --env-file .env ./dist/index.js",
+		"test": "vitest --run --passWithNoTests",
+		"lint": "eslint src --fix"
 	},
 	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@stylistic/eslint-plugin": "^6.1.2",
+		"@stylistic/eslint-plugin-ts": "^4.4.1",
 		"@types/node": "^26.6.4",
+		"@typescript-eslint/eslint-plugin": "^8.79.0",
+		"eslint": "^10.17.0",
+		"jiti": "^2.7.0",
 		"tsx": "^4.23.15",
-		"typescript": "^7.0.2"
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.79.0",
+		"vitest": "^4.1.11"
 	}
 }

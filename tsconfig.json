@@ -1,11 +1,18 @@
 {
 	"compilerOptions": {
-		/* Basic Options */
-		"target": "ESNext",
-		"module": "node16",
+		/*  Basic Options  */
+		"module": "nodenext",
+		"target": "es2020",
 		"allowJs": false,
-		"rootDir": "./src",
+		"sourceMap": true,
 		"outDir": "dist",
+		"types": [
+			"node"
+		],
+		"lib": [
+			"ES2024"
+		],
+		"rootDir": "./src",
 		/* Strict Type-Checking Options */
 		"strict": true,
 		"noImplicitAny": true,
@@ -21,11 +28,14 @@
 		"noImplicitReturns": true,
 		"noFallthroughCasesInSwitch": true,
 		/* Module Resolution Options */
-		"moduleResolution": "node16",
+		"moduleResolution": "nodenext",
 		"resolveJsonModule": true,
 		"esModuleInterop": true,
 		/* Advanced Options */
 		"skipLibCheck": true,
 		"forceConsistentCasingInFileNames": true
-	}
+	},
+	"include": [
+		"src/**/*"
+	],
 }
